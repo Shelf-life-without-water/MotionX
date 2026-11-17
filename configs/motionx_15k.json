@@ -1,0 +1,59 @@
+{
+  "seed": 42,
+  "total_steps": 15000,
+  "module": {
+    "segments": 8,
+    "width": 64,
+    "min_width": 0.0078125,
+    "cut_freeze_steps": 0,
+    "cut_ramp_steps": 0,
+    "time_warmup_steps": 5000,
+    "temporal_weight": 0.0,
+    "point_weight": 1.0,
+    "interval_weight": 1.0,
+    "exposure_weight": 0.25,
+    "perceptual_weight": 0.25,
+    "reference_weight": 0.1,
+    "coefficient_mode": "independent"
+  },
+  "optimizer": {
+    "lr": 0.0001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0.01,
+    "foreach": false
+  },
+  "schedule": {
+    "warmup_steps": 250,
+    "start_factor": 0.1,
+    "cosine_end": 12500,
+    "min_lr": 1e-05,
+    "extension_lr": 1e-05
+  },
+  "stages": [
+    {
+      "end": 3750,
+      "patch": 256,
+      "micro": 8,
+      "accum": 2
+    },
+    {
+      "end": 7500,
+      "patch": 384,
+      "micro": 4,
+      "accum": 2
+    },
+    {
+      "end": 15000,
+      "patch": 512,
+      "micro": 2,
+      "accum": 2
+    }
+  ],
+  "world_size": 8,
+  "workers_per_rank": 2,
+  "save_every": 500
+}

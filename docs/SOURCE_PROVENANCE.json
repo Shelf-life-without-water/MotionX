@@ -1,0 +1,80 @@
+{
+  "upstream": {
+    "repository": "https://github.com/junsung6140/PickMoment",
+    "backbone_commit": "06ecc27c20961beacd4d42f7b7e6d1d3b634cc0a",
+    "metric_commit": "233f33c5e97c135b0607a954ca4449a30e37ede5"
+  },
+  "files": [
+    {
+      "file": "motionx/field.py",
+      "source": "engine/legacy_positive_field.py",
+      "original_sha256": "826020e6d2cc9575c6771791f6519024aa5f36ccd9d99a7e503c69e02b4c08a3",
+      "changes": "Comments/docstrings removed; package imports and public names reorganized. Numerical operators retained unless listed in docs/RELEASE.md."
+    },
+    {
+      "file": "motionx/coefficients.py",
+      "source": "engine/coeff_field.py",
+      "original_sha256": "282ff442f6ffc4b86ffc1beb8fe2ce33148b8ecae77ce118302a519ae16e1c7c",
+      "changes": "Comments/docstrings removed; package imports and public names reorganized. Numerical operators retained unless listed in docs/RELEASE.md."
+    },
+    {
+      "file": "motionx/_adapter.py",
+      "source": "engine/ab_model.py",
+      "original_sha256": "011ace984531c83d44e18baf76c3f253a58ed5c4bda457273577f96ffb7621d4",
+      "changes": "Comments/docstrings removed; package imports and public names reorganized. Numerical operators retained unless listed in docs/RELEASE.md."
+    },
+    {
+      "file": "motionx/_factory.py",
+      "source": "engine/ea2_model.py",
+      "original_sha256": "9ad51b43863600adf9c33c4831246eb53c5dd7d2662cd9f94c93a7910ea5a5af",
+      "changes": "Comments/docstrings removed; package imports and public names reorganized. Numerical operators retained unless listed in docs/RELEASE.md."
+    },
+    {
+      "file": "motionx/kernels.py",
+      "source": "engine/legacy_kernels.py",
+      "original_sha256": "905afebbcc07a81e93093c68156bd7cb2e7051ec3d7546d44e4892f2c1bad573",
+      "changes": "Comments/docstrings removed; package imports and public names reorganized. Numerical operators retained unless listed in docs/RELEASE.md."
+    },
+    {
+      "file": "motionx/objective.py",
+      "source": "engine/ab_objective.py",
+      "original_sha256": "d51bc22d6c3da9b209d26ed3f19b928de3d4797c663e65d5c012f89ddbe1c5ff",
+      "changes": "Comments/docstrings removed; package imports and public names reorganized. Numerical operators retained unless listed in docs/RELEASE.md."
+    },
+    {
+      "file": "motionx/distributed.py",
+      "source": "engine/ddp_checkpoint_compat.py",
+      "original_sha256": "c28c19eeb24366817ea28ce6faab80de32835e12db526688e9764d4ef50ff6cc",
+      "changes": "Comments/docstrings removed; package imports and public names reorganized. Numerical operators retained unless listed in docs/RELEASE.md."
+    },
+    {
+      "file": "motionx/decoder.py",
+      "source": "decoder63.py",
+      "original_sha256": "ffdae493ec7b08d920d438507b40caa1fabbe2aa9f7d7af239e5598261159444",
+      "changes": "Comments/docstrings removed; package imports and public names reorganized. Numerical operators retained unless listed in docs/RELEASE.md."
+    },
+    {
+      "file": "motionx/_vendor/backbone.py",
+      "source": "engine/official/models/pickmoment.py",
+      "original_sha256": "c8e5991740357cbee0943d5743f3f0d6a59e4bc09acfbd5c284a4d475899c394",
+      "changes": "Comments/docstrings removed; package imports and public names reorganized. Numerical operators retained unless listed in docs/RELEASE.md."
+    },
+    {
+      "file": "motionx/_vendor/metrics.py",
+      "source": "official/eval_metrics.py",
+      "original_sha256": "8d7ca1f7d78bb5be2429053279fbd964a37b221c14c957afb75a48f426da20df",
+      "changes": "Comments/docstrings removed; package imports and public names reorganized. Numerical operators retained unless listed in docs/RELEASE.md."
+    },
+    {
+      "file": "motionx/_vendor/dists.py",
+      "source": "engine/metric_assets/DISTS_pt.py",
+      "original_sha256": "69b63ebd4e1aece0f79a3b922ba803b5f6fec127babee94869e9eceaa42b4612",
+      "changes": "Comments/docstrings removed; package imports and public names reorganized. Numerical operators retained unless listed in docs/RELEASE.md."
+    },
+    {
+      "file": "motionx/raw_data.py",
+      "source": "engine/official/dataloader/gopro.py + engine/ab_data.py",
+      "changes": "Insert existing target capture directly; remove runtime source injection. Preserve crop, augmentation, RNG draw order and query sampling."
+    }
+  ]
+}

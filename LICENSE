@@ -1,0 +1,5 @@
+This source tree contains components with different rights holders and licenses.
+
+The upstream-derived backbone, data and evaluation components remain subject to the license and attribution notices in NOTICE and licenses/UPSTREAM_LICENSE.txt. The DISTS source remains subject to licenses/DISTS_LICENSE.txt. Pretrained model and dataset licenses are separate and are not replaced by this file.
+
+No blanket relicensing of third-party code or weights is granted by this repository. Rights to original MotionX contributions are retained by their authors; this packaging does not select a new public license for those contributions.

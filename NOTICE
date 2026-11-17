@@ -1,0 +1,20 @@
+MotionX 15K source provenance
+
+The interval-conditioned FLUX backbone in motionx/_vendor/backbone.py and the GoPro loader in motionx/raw_data.py are derived from PickMoment:
+https://github.com/junsung6140/PickMoment
+Backbone/loader source commit: 06ecc27c20961beacd4d42f7b7e6d1d3b634cc0a
+Copyright (c) 2026 Junseong Shin, Hyeonsu Jo, Daehyun Kim, Tae Hyun Kim.
+The supplied upstream CC BY-NC 4.0 license notice is retained in licenses/UPSTREAM_LICENSE.txt.
+Changes: package layout, interface names, comments/docstrings removed, unused entry points removed, and direct insertion of the existing MotionX training target capture. No claim of independent authorship is made for the upstream components.
+
+motionx/_vendor/metrics.py is derived from the evaluation source at commit 233f33c5e97c135b0607a954ca4449a30e37ede5 in the same repository. Its SSIM implementation identifies the AdaRevD metric convention; its RealBlur alignment follows the RealBlur protocol. The relevant source references are:
+https://github.com/INVOKERer/AdaRevD
+https://github.com/rimchang/RealBlur
+
+motionx/_vendor/dists.py derives from the DISTS implementation by Keyan Ding et al. at commit 1267d8cb626c98706db3697422701c56a85ebf2e:
+https://github.com/dingkeyan93/DISTS
+The source license is retained in licenses/DISTS_LICENSE.txt. Its learned metric parameters and pretrained VGG features are not distributed here.
+
+FLUX.2-klein-4B is a separately distributed Black Forest Labs backbone. Its model files and license are not included in this source archive. Obtain those files under their own applicable terms.
+
+The MotionX representation, training objective integration, checkpoint loader and execution entry points are packaged separately from the upstream modules. All numerical claims require the stated checkpoint, preprocessing and metrics protocol. Private repository visibility does not remove source license obligations.

@@ -1,0 +1,37 @@
+{
+  "state": "LOCAL_CHECKS_PASS",
+  "unit_tests": 8,
+  "checks": {
+    "head_state_keys_shapes_equal": true,
+    "head_outputs_bitwise_equal_cpu": true,
+    "head_input_gradients_bitwise_equal_cpu": true,
+    "head_parameter_gradients_bitwise_equal_cpu": true,
+    "backbone_encode_operators_unchanged": true,
+    "backbone_decode_operators_unchanged": true,
+    "backbone__pack_latents_operators_unchanged": true,
+    "backbone__unpack_latents_operators_unchanged": true,
+    "backbone_predict_velocity_operators_unchanged": true,
+    "backbone_predict_mean_image_operators_unchanged": true,
+    "metric_calc_ssim_3d_operators_unchanged": true,
+    "metric_calc_psnr_rgb_operators_unchanged": true,
+    "metric_to_uint8_operators_unchanged": true,
+    "metric_ecc_align_operators_unchanged": true,
+    "metric_calc_psnr_masked_operators_unchanged": true,
+    "metric_calc_ssim_masked_operators_unchanged": true,
+    "raw_data_and_target_capture_bitwise_equal_cpu_three_seeds": true
+  },
+  "runtime": {
+    "torch": "2.5.1+cpu",
+    "numpy": "2.5.4",
+    "device": "cpu"
+  },
+  "gpu_model_loading": "NOT_RUN",
+  "full_checkpoint_output_equivalence": "NOT_RUN",
+  "training_execution": "NOT_RUN",
+  "github_upload": "NOT_RUN_AUTHENTICATION_REQUIRED",
+  "publisher_tests": {
+    "private_creation_flag": "PASS_MOCK",
+    "public_destination_rejection": "PASS_MOCK",
+    "real_github_upload": "NOT_RUN_AUTHENTICATION_REQUIRED"
+  }
+}
